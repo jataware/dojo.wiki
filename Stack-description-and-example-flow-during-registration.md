@@ -1,6 +1,7 @@
 ## Diagram of stack
-![DojoStack](https://github.com/jataware/dojo-stack/assets/651670/4614b50d-21ed-4c49-bfe9-53275f293b8e)
 
+![DojoStack](https://github.com/jataware/dojo-stack/assets/651670/4614b50d-21ed-4c49-bfe9-53275f293b8e)
+[Excalidraw file](../assets/DojoStack.excalidraw)
 
 The dojo stack is made up of multiple services that work together to provide full functionality.
 
