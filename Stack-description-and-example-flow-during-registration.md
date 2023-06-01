@@ -1,5 +1,6 @@
 ## Diagram of stack
-![DojoStack](https://github.com/jataware/dojo-stack/assets/651670/33cb4fe7-cadd-4c4d-bb26-735e7aef092e)
+![DojoStack](https://github.com/jataware/dojo-stack/assets/651670/4614b50d-21ed-4c49-bfe9-53275f293b8e)
+
 
 The dojo stack is made up of multiple services that work together to provide full functionality.
 
@@ -12,3 +13,6 @@ The primary services in the stack are (more detailed descriptions below):
 * **UI** - 
 * **RQ Worker** - 
 * **Airflow** - 
+
+
+
