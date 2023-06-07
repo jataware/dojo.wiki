@@ -1,3 +1,7 @@
+Status: Review the validity of the following documentation. It may be outdated.
+
+We currently use postgres for airflow, and elasticsearch for the Dojo API.
+
 **Intro to the api-postgres database:**
 
 In the docker-compose.yaml file the api-postgres service needs to be defined. The environment values "POSTGRES_DB", "POSTGRES_PASSWORD", and "POSTGRES_USER" are all needed in creating the database on docker-compose up. 
