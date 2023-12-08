@@ -5,7 +5,7 @@
 
 The dojo stack is made up of multiple services that work together to provide full functionality.
 
-The primary services in the stack are (more detailed descriptions below):
+## Primary Stack Services
 
 * **API** - FastAPI service that handles the majority of the data storage, and CRUD endpoints. Python-based server.
 * **ElasticSearch** - Primary datastore for the the project
@@ -14,6 +14,3 @@ The primary services in the stack are (more detailed descriptions below):
 * **UI** - Web Application where users can perform most operations. Alternatively can use the API only
 * **RQ Worker** - Redis Queue Worker that takes queued tasks from redis and performs certain async operations, then stores the result for the UI or API to consume (async)
 * **Airflow** - Runs Models from container after having registered a given model.
-
-
-

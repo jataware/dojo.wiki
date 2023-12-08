@@ -37,3 +37,6 @@ See [[Stack Overview]].
 ### Customizing Setup
 After trying the running app (especially the web UI), you may want to custommize the
 configuration. See [[Setting up the environment]].
+
+### User Documentation
+<https://www.dojo-modeling.com/>

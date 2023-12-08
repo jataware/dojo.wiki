@@ -17,6 +17,10 @@ DATASET_STORAGE_BASE_URL=s3://datasets/
 DOCUMENT_STORAGE_BASE_URL=s3://documents/
 ```
 
+```python
+# TODO Proper Overview on what values to use for development vs production
+```
+
 When working exclusively on docker on this stack and changing values on the `envfile`, a simple `make restart` from the project directory will:
 a) Re-generate a docker-compose file with all the services and latest updated values from `envfile`
 b) Restart all services to use these settings
