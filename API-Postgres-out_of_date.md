@@ -1,4 +1,5 @@
-**Status: Review the validity of the following documentation. It may be outdated.**
+## Article Status: Currently handled by Docker Setup.
+Use the below info as reference, as it may be out of date.
 
 We currently use postgres for airflow, and elasticsearch for the Dojo API.
 
