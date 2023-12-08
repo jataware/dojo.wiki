@@ -1,7 +1,7 @@
 
 # Developer Workflow
 
-### Or, A Day on The Life of Dojo Developer
+Or, A Day on The Life of Dojo Developer
 
 #### If computer restarted
 
