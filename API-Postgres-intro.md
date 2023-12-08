@@ -1,4 +1,4 @@
-Status: Review the validity of the following documentation. It may be outdated.
+**Status: Review the validity of the following documentation. It may be outdated.**
 
 We currently use postgres for airflow, and elasticsearch for the Dojo API.
 
