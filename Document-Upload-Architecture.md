@@ -1,7 +1,7 @@
 
 # Sequence Diagram
 
-[Document Upload Sequence Flow](assets/Dojo_Document_Upload_Sequence_D2.png)
+![Document Upload Sequence Flow](assets/Dojo_Document_Upload_Sequence_D2.png)
 
 Relevant Services:
 
