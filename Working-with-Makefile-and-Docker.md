@@ -1,8 +1,8 @@
 
-# Makefile and Docker Integration
+# Make and Docker Integration
 
 Developers familar with Docker and docker-compose might be surprised to find that the docker-compose.yaml on the root of the repo is programmatically generated, and updated,
-by the Makefile tasks.
+by the `make` build tasks.
 
 Each service contains it's own docker-compose.yaml details:
 - ui/docker-compose.yaml
@@ -16,7 +16,7 @@ Each service contains it's own docker-compose.yaml details:
 Additionally, an overrides file contains any changes modified for local development or production:
 `docker-compose.build-override.yaml`
 
-The Makefile tasks `docker-compose.yaml` stitches together the `envfile`, and the above `*/docker-compose*` files into the final docker-compose.yaml file.
+The `make` tasks `docker-compose.yaml` stitches together the `envfile`, and the above `*/docker-compose*` files into the final docker-compose.yaml file.
 
 Inspect the `Makefile` to understand which tasks will regenerate the docker-compose file, or manually run
 ```
