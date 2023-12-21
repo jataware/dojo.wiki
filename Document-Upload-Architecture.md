@@ -73,6 +73,6 @@ This tasks will download the .mmd extractions file into memory, and loop through
 4. Upload each text/embedding pair to elasticsearch into the /document_paragraphs index.
 5. Update the **Document** object in elasticsearch with the final `processed_at` timestamp.
 
-Once the final RQWorker step is completed (on the paragraph_embeddings_processors.calculate_store_embeddings task), the document can be considered as processed, and can be search through using the Dojo API's semantic search or Knowledge AI LLM feature.
+Once the final RQWorker step is completed (`paragraph_embeddings_processors.calculate_store_embeddings` task), the document can be considered as processed and can be searched through using the Dojo API's semantic search or Knowledge AI feature.
 
 
