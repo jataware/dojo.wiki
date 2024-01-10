@@ -1,5 +1,5 @@
 
-# Sequence Diagram
+# Sequence Diagram with NOS_OCR
 
 ![Document Upload Sequence Flow](assets/Dojo_Document_Upload_Sequence_D2.png)
 
@@ -75,4 +75,7 @@ This tasks will download the .mmd extractions file into memory, and loop through
 
 Once the final RQWorker step is completed (`paragraph_embeddings_processors.calculate_store_embeddings` task), the document can be considered as processed and can be searched through using the Dojo API's semantic search or Knowledge AI feature.
 
+# Without a NOS_OCR+GPU
 
+If `OCR_URL` is not present on the dojo stack `envfile`, the above process is simplified to:
+Upon uploading a document from UI -> API, the API queues the rqworker task `paragraph_embeddings_processor:full_document_process` instead of calling the service at OCR url. This rqworker task will download the uploaded PDF, perform the OCR extractions, create the paragraph embeddings, and populate the elasticsearch backend with the resulting paragraphs. This option creates inferior text extractions than the option with NOS_OCR, at a cheaper cost (no need for an external service with a GPU available at all times).
